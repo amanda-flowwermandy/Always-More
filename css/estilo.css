@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*index.html*/
+.back{
+    background-color:#ede8df;
+    color: #3a5a40;
+}
+.ground{
+    background-color: #3a5a40;
+    color: #ede8df;
+}
+.box-img{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+.foto1{
+    background-image: url(../imagens/background1.jpg);
+}
+.foto2{
+    background-image: url(../imagens/background.jpg);
+    left: 100%;
+    transition: left 1s;
+}
+.foto1, .foto2 {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    position: absolute;
+}
+.box-img:hover .foto2{
+    left: 0%;
+}
+nav{
+    display: flex;
+    justify-content:center;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    padding: 0.63em;
+}
+nav ul li a {
+    margin: 0 1.25em;
+    color:#3a5a40;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    color: #ede8df;
+    background-color:#3a5a40;
+}
+hr{
+    border-color: #d4c799;
+    border-style:solid;
+    z-index: 2;
+}
+#titulo1{
+    margin: 4em 0 0;
+    text-align: center;
+    font-size: 35px;
+    padding: 0.63em;
+    background-color: #ede8df;
+    opacity: 0.9;
+}
+.text{
+    position: relative;
+    font-size: 18px;
+    width: 50%;
+    left: 25%;
+    right: 25%;
+    text-align: center;
+    color:#3a5a40;
+    margin-top: 1.25em;
+    background-color: #ede8df;
+    opacity: 0.9;
+}
+button{
+   display: block;
+   position: relative;
+   margin-left: auto;
+   margin-right: auto;
+   margin-top: 0.94em;
+   font-size: 16px;
+   background-color:#3a5a40;
+   color: #ede8df;
+   border-radius: 4px;
+   width: 7.5em;
+   opacity: 0.9;
+}
+#link{
+    color: #ede8df;
+    text-decoration: none;
+}
+footer {
+    color:#19281c;
+    bottom: 0;
+    width: 100%;
+    position: fixed;
+    display: block;
+    text-align: center;
+    font-size: 18px;
+  }
+/*sobrenos.html*/
+.title{
+    background-color: #ede8df;
+    color: #3a5a40;
+    text-align: center;
+    padding-bottom: 25px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+#sobre{
+    padding: 20px;
+    text-align: justify;
+    margin-left: 4%;
+    width: 90%;
+    height: 60vh;
+}
+#fotografia{
+    background-image: url(../imagens/faixa2.jpeg);
+    height: 20vh;
+}
+/*contato.html*/
+#contact{
+    background-color:#3a5a40;
+    color:#ede8df;
+    background-image: url(../imagens/back1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#container3{
+    display: flex;
+    justify-content:left;
+    margin-top: 1.55em;
+    margin-left: 0.94em;
+}
+#container3 ul{
+    font-size: 18px;
+    padding: 0.3em;
+}
+#container3 li{
+    list-style: none;
+    padding: 0.3em;
+    font-size: 18px;
+}
+.form{
+   margin-top: 1.55em;
+   margin-left: 1.5em;
+   color:#19281c;
+}
+form input{
+    background-color:#3a5a40;
+    width: 500px;
+    height: 25px;
+}
+form textarea{
+    background-color:#3a5a40;
+}
+::placeholder{
+    color: #ede8df;
+    font-size: 15px;
+    padding-right: 10px;
+}
+.button{
+    width: 120px;
+    color: #ede8df;
+    margin-right:15px;
+    margin-bottom: 15px;
+}
+.metade{
+    background-color:#3a5a40;
+    color: #ede8df;
+    height: 40vh;
+}
+#contato{
+    text-align: left;
+    padding-top: 25px;
+    padding-left: 25px;
+}
+.redes{
+    color: #ede8df;
+}
+@media screen and (max-width: 768px) {
+    body{
+        font-size: 15px;
+        }
+    #titulo1{
+        font-size: 25px; 
+        }
+    nav ul li a{
+        margin: 0 10px;
+        }
+    .text{
+        margin-top: 10px;
+        }  
+    #container{
+        display: grid;
+        grid-template-columns: 3fr;
+        text-align: center;
+            } 
+}
+/*produtos.html*/
+.container2 nav{
+    display: flex;
+    justify-content:center;
+}
+.container2 nav ul{
+    list-style: none;
+    display: flex;
+    padding: 0.63em;
+}
+.container2 nav ul li a {
+    margin: 0 1.5em;
+    color:#ede8df;
+    text-decoration: none;
+}
+.container2 nav ul li a:hover{
+    color:#3a5a40;
+    background-color:#ede8df;
+}
+#parteum{
+    background-color: #3a5a40;
+    height: 30vh;
+}
+#titulo3{
+    color: #ede8df;
+    margin: 40px 30px;
+    text-align: center;
+}
+#produto{
+    background-color: #ede8df;
+}
+#container{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: justify;
+    gap: 30px;
+    margin-top: 20px;
+}
+#container h3{
+    text-align: center;
+    margin-bottom: 15px;
+}
+#container img{
+    margin-bottom: 15px;
+}
+#container p{
+    width: 250px
+}
+@media screen and (max-width: 390px) {
+    .container2 nav ul li a{
+        margin: 0 8px;
+            } 
+    nav ul li a{
+    margin: 0 8px;
+        }  
+    #parteum{
+    background-color: #3a5a40;
+    height: 15vh;
+        }
+    #titulo3{
+    margin: 10px 30px;
+        }
+    .metade{
+    background-color:#3a5a40;
+    color: #ede8df;
+    height: 30vh;
+        }
+    #container3 ul{
+    font-size: 15px;
+    padding: 5px;
+        }
+     #contato{
+    text-align: left;
+    padding-top: 25px;
+    padding-left: 25px;
+    font-size: 25px;
+        }
+    .form{
+    margin-left:0;
+    padding: 10px;
+    }
+    form input{
+    background-color:#3a5a40;
+    width: 350px;
+    height: 25px;
+        } 
+    form textarea{
+    background-color:#3a5a40;
+    width: 350px;
+        } 
+    #fotografia{
+    height: 45vh;       
+        }
+    #container{
+    display: grid;
+    grid-template-columns: 3fr;
+    text-align: center;
+    }
+    #container p{
+    max-width: 250px;
+    justify-content:center;
+    margin-left: 17%;
+    text-align: justify;
+    }
+
+}
+
+   
